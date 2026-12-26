@@ -1,0 +1,6 @@
+{
+  "name": "Logistics & Procurement Training",
+  "description": "Master logistics and procurement from zero with flexible online training for South Africans. Learn supply chain, stock, warehousing and more for R147.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
